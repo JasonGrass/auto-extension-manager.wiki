@@ -45,19 +45,18 @@ e.g. *baidu.com* 表示包含 "baidu.com" 的 host
 
 ## 🍬 权限说明
 
-`读取您的浏览记录`   
+- `读取您的浏览记录`   
+
 目的是读取打开的标签页的中的 URL, 根据当前 URL 中的 host，那进行规则和匹配和执行
 
 > 本插件管理工具不收集任何您的浏览记录，所有的规则判断都在本地运行
 
 [chrome.tabs - Chrome Developers](https://developer.chrome.com/docs/extensions/reference/tabs/ )
 
-`管理您的应用、扩展程序和主题背景`  
+- `管理您的应用、扩展程序和主题背景`  
+
 用于获取安装的插件列表，并根据规则禁用或者启用指定的扩展
 
-[chrome.management - Chrome Developers](https:The link you provided (developer.chrome.com/docs/extensions/reference/management/) directs to the official documentation for Chrome extensions.
-
-
-
+[chrome.management - Chrome Developers](https://developer.chrome.com/docs/extensions/reference/management/ ) 
 
 
