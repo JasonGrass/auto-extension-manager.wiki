@@ -21,7 +21,7 @@
 
 `通配符` * 表示任意个字符（包括0个），? 表示任何单个字符
 
-e.g. *baidu.com* 表示包含 "baidu.com" 的 host
+e.g. `*baidu.com*` 表示包含 "baidu.com" 的 host
 
 ### 2 扩展（组）
 
