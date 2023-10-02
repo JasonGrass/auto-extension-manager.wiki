@@ -16,6 +16,9 @@
 
 在浏览器在打开 `chrome://extensions/`, 点击 `更新` 即可手动让浏览器更新扩展，前提是网络是 OK 的。
 
+![image](https://github.com/JasonGrass/auto-extension-manager/assets/10756994/56132f88-c72e-482c-aeed-f3afa7aecdb6)
+
+
 🎈 2 使用离线安装包升级
 
 通过手动安装离线包的方式，来更新扩展，安装前先导出配置备份，以防万一。
