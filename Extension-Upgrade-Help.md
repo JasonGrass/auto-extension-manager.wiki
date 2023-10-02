@@ -12,15 +12,16 @@
 
 ## 如何手动升级
 
-可以通过手动离线安装最新版本的方式，来更新扩展，安装前先导出配置备份，以防万一。
+🎈 1 手动检查升级
+
+在浏览器在打开 `chrome://extensions/`, 点击 `更新` 即可手动让浏览器更新扩展，前提是网络是 OK 的。
+
+🎈 2 使用离线安装包升级
+
+通过手动安装离线包的方式，来更新扩展，安装前先导出配置备份，以防万一。
 
 可以在 <https://www.crxsoso.com/webstore/detail/efajbgpnlnobnkgdcgcnclngeolnmggp> 这里下载最新版本的离线包，
 
 ![image](https://github.com/JasonGrass/auto-extension-manager/assets/10756994/ef390fb0-82b6-49b7-bfcb-a1e5337e5a05)
 
 图示位置有离线安装教程
-
-
-
-
-
