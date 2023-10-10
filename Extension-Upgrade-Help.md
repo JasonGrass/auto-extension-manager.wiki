@@ -23,6 +23,9 @@
 
 通过手动安装离线包的方式，来更新扩展，安装前先导出配置备份，以防万一。
 
+![image](https://github.com/JasonGrass/auto-extension-manager/assets/10756994/54dab2d4-9d48-4480-bf93-1fcde58ad09c)
+
+
 可以在 <https://www.crxsoso.com/webstore/detail/efajbgpnlnobnkgdcgcnclngeolnmggp> 这里下载最新版本的离线包，
 
 ![image](https://github.com/JasonGrass/auto-extension-manager/assets/10756994/ef390fb0-82b6-49b7-bfcb-a1e5337e5a05)
