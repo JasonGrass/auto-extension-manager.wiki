@@ -28,6 +28,7 @@
 
 可以在 <https://www.crxsoso.com/webstore/detail/efajbgpnlnobnkgdcgcnclngeolnmggp> 这里下载最新版本的离线包，
 
-![image](https://github.com/JasonGrass/auto-extension-manager/assets/10756994/ef390fb0-82b6-49b7-bfcb-a1e5337e5a05)
+![image](https://github.com/JasonGrass/auto-extension-manager/assets/10756994/df6c7d56-9fc3-4600-b8c0-04177854f96a)
+
 
 图示位置有离线安装教程
